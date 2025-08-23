@@ -239,5 +239,4 @@ export default function Home() {
     </div>
   );
 }
-button { cursor: pointer; }
-img { display: block; }
+
